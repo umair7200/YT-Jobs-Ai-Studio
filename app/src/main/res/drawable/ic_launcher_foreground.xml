@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Red rounded YouTube-style card background -->
+    <path
+        android:fillColor="#FF0000"
+        android:pathData="M32,36 h44 a12,12 0 0 1 12,12 v12 a12,12 0 0 1 -12,12 h-44 a12,12 0 0 1 -12,-12 v-12 a12,12 0 0 1 12,-12 z" />
+    <!-- White play triangle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,46 L64,54 L48,62 Z" />
+    <!-- AI Sparkle 1 Top Right -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M78,32 L80,36 L84,38 L80,40 L78,44 L76,40 L72,38 L76,36 Z" />
+    <!-- AI Sparkle 2 Bottom Left -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M28,66 L29.5,69 L32.5,70.5 L29.5,72 L28,75 L26.5,72 L23.5,70.5 L26.5,69 Z" />
+</vector>

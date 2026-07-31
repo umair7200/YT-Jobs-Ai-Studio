@@ -1,0 +1,6 @@
+{
+  "name": "YTJobs AI",
+  "description": "YouTube Creator AI Studio for SEO Metadata generation, Multimodal Face & Video analysis, Thumbnail Design suggestions, and App Flow tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
